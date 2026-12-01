@@ -1,0 +1,3 @@
+[lint.per-file-ignores]
+# The tests add the original p1 src directory to sys.path before importing main.
+"tests/test_main.py" = ["E402"]

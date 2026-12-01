@@ -1,0 +1,9 @@
+title = "Warehouse CI"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "warehouse-demo-token"
+description = "Synthetic token used in the course demo"
+regex = '''WHCI_DEMO_[A-Z0-9]{24}'''
