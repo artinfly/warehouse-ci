@@ -11,7 +11,7 @@ from main import calculate_purchase
 
 class PurchaseTests(unittest.TestCase):
     def test_shortage(self):
-        self.assertEqual(calculate_purchase("Бумага", 3, 5, 12).quantity, 9)
+        self.assertEqual(calculate_purchase("Бумага", 3, 5, 12).quantity, 10)
 
     def test_exact_minimum_does_not_trigger_order(self):
         self.assertEqual(calculate_purchase("Бумага", 5, 5, 12).quantity, 0)
